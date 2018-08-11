@@ -14,3 +14,5 @@
 2. Reinstall original version of package in the other project
     - run `yarn install --check-files`
 
+Regardless of what other phosphor packages you link, you'll probably also need to link in `@phosphor/messaging` as well. This is due to the `MessageLoop` singleton that `messaging` provides
+
