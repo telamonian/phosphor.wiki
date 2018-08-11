@@ -5,12 +5,12 @@
 2. Register a link to the modded packaged
     - navigate to `packages/<package-of-interest>` and run `yarn link`
 3. Link modded package in other project
-    - navigate to dir above `packages` in the other project, then run `yarn link phosphor/@<package-of-interest>`
+    - navigate to dir above `packages` in the other project, then run `yarn link @phosphor/<package-of-interest>`
 
 # To unlink:
 
 1. Unlink modded package in other project
-    - navigate to dir above `packages` in the other project, then run `yarn unlink phosphor/@<package-of-interest>`
+    - navigate to dir above `packages` in the other project, then run `yarn unlink @phosphor/<package-of-interest>`
 2. Reinstall original version of package in the other project
     - run `yarn install --check-files`
 
